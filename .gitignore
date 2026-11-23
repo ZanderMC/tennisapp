@@ -11,7 +11,7 @@
 !.yarn/versions
 
 # testing
-
+QA/evidence
 
 # next.js
 /.next/
