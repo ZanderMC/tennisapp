@@ -1,9 +1,9 @@
 import { defineConfig, devices } from "@playwright/test";
 
 export default defineConfig({
-  testDir: "./QA",
+  testDir: "./Repositorio_QA",
   fullyParallel: true,
-  reporter: [["html", { outputFolder: "QA/evidence/playwright-report" }], ["list"]],
+  reporter: [["html", { outputFolder: "Repositorio_QA/evidence/playwright-report" }], ["list"]],
   use: {
     baseURL: "http://127.0.0.1:3000",
     trace: "on",
